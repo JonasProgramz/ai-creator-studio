@@ -32,7 +32,7 @@ Ein Video, bei dem man denkt, ein Motion-Design-Studio hätte es gemacht. Jede S
 
 **Kopf nie angeschnitten.** `scripts/kopf.py` misst den Bereich, in dem sich der Kopf bewegt, `studio.js` hält ihn in jedem Ausschnitt frei.
 
-**Fremde Menschen und private Daten.** In echten Screenshots Profilbilder und Namen anderer abdecken. Schlüssel, Passwörter, Pfade, Kundennamen und private Daten der Person nie lesbar im Bild, außer sie will es ausdrücklich.
+**Fremde Menschen und private Daten.** In echten Screenshots Profilbilder und Namen anderer abdecken. Schlüssel, Passwörter, Pfade, Kundennamen und private Daten der Person nie lesbar im Bild, außer sie will es ausdrücklich. Jede Abdeckung beginnt mindestens 0,25 s, bevor die Stelle zu sehen ist, und endet 0,25 s danach. Am Anfang eines Teils gilt die Abdeckung des Teils davor noch 0,5 s weiter, weil die Bildschirmaufnahme nach einem Schnitt nachzieht (`references/technik.md`, Stolpersteine). Vor dem Final einmal im fertigen Video nachsehen, nicht nur in den Teilen.
 
 **Werbung kennzeichnen.** Läuft eine Sponsor-Integration, ist das die ganze Zeit erkennbar. Rabatte, die es nur über einen persönlichen Link gibt, nie so zeigen, als gälten sie für alle.
 
