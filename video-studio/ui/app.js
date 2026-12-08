@@ -685,6 +685,9 @@ function liveMedien(p, lokal) {
     const s = +v.dataset.start || 0, dauer = +v.dataset.duration || Infinity, ab = +v.dataset.mediaStart || 0;
     v.muted = true;
     const soll = lokal - s + ab, drin = lokal >= s && lokal < s + dauer;
+    // Außerhalb seines Fensters blendet der Render ein Video aus. Hier muss das von Hand passieren, sonst liegt ein später
+    // startendes Video mit seinem ersten Bild über dem laufenden darunter und die Stelle sieht aus wie ein Standbild.
+    v.style.visibility = drin ? '' : 'hidden';
     if (!drin) { if (!v.paused) v.pause(); continue; }
     if (spielt) {
       if (v.paused) { v.currentTime = soll; v.play().catch(() => {}); }
