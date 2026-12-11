@@ -172,6 +172,7 @@ Mit jedem Entwurf kommen die Quellen der Kompositionen an den Ablageort aus `vid
 
 ## Stolpersteine
 
+- **Clip nachträglich in `voll.mp4` einsetzen** (zum Beispiel ein eigenes Reel): an einer Schnittgrenze der Schnittliste einsetzen, nie in der Mitte zwischen zwei Whisper-Wörtern. Whisper setzt Wortenden oft 0,2 s zu früh, dann ist der letzte Laut davor abgeschnitten und der Rest des Clips läuft erst nach dem Einschub. Vor dem Einschub rund 0,4 s Stille lassen und seinen Ton kurz ein- und ausblenden. Danach alle Medien der betroffenen Teile neu schneiden, auch den Kamerakreis, falls ein eigenes Skript ihn macht.
 - `zusammen.py` hat früher still alte Teile eingesetzt, wenn ein Render abbrach. Die Prüfung nicht umgehen, außer bewusst mit `--trotzdem`.
 - **`zusammen.py` prüft zu breit:** `werkzeug.mjs` kopiert vor jedem `check`, `bilder` und `render` die `assets/` in den Teil-Ordner, und `effekte.json` kommt oft nach dem Render dazu. Beides macht den Teil „älter als die Quelle“, obwohl `index.html` und `media/` unverändert sind. Vor dem Zusammensetzen deshalb selbst `index.html` und `media/*` gegen den Render vergleichen und bei unveränderter Quelle den Render anfassen (`os.utime`).
 - Lautheit: `loudnorm` allein landete bei einer Sprechstimme bei -16 bis -17 LUFS, weil kurze laute Silben die Anhebung bremsen. `projekt.lautheit` misst deshalb, hebt an, begrenzt Spitzen in Mono und misst nach.
