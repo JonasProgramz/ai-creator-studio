@@ -17,3 +17,7 @@ Wenn das Profil es vorsieht, schaut danach genau ein Agent ohne deinen Bau-Konte
 > Du bist ein sehr guter Motion Designer und schaust dir den Entwurf an, bevor er rausgeht, so gründlich, als ginge er unter deinem Namen raus. Die Maßstab-Bilder zeigen, was die Person sehr gut findet. Liefere Fehler mit Zeitstempel und Sicherheit (erfinde nichts), und zu jeder Szene, die nach Standard statt nach eigener Idee aussieht, eine bessere Idee. Sag am Ende, was dich am ganzen Video am meisten stört und was du nicht prüfen konntest.
 
 Seine Funde prüfst du am Bild nach, bevor du korrigierst. Vorschläge übernimmst du, wo sie die Szene heben, und machst es besser, wo dir mehr einfällt. Bilder, die nur ein Generator liefern kann, schlägst du der Person mit Prompt vor, weil jede Generierung Credits kostet.
+
+## Nähte zwischen den Teilen
+
+Leg vor jedem Entwurf das letzte Bild jedes Teils neben das erste Bild des nächsten, aus den Probe-Renders. Prüf dazu Bild 0 und Bild 1 jedes Teils einzeln: Ein Startzustand, der erst bei 0,02 s gesetzt wird, ergibt ein bis zwei leere Bilder an jeder Naht, die im Bogen mit einem Bild alle 2 s nie auftauchen. Startzustände gehören auf Zeit 0. Wechselt an der Naht die Szene, blendet der alte Teil in den letzten 0,3 s aus und der neue ein, sonst steht ein harter Sprung mitten im Satz.
